@@ -2,9 +2,7 @@ package Mastery;
 
 public class House {
 
-    /*
-     * Draws the triangular roof with a flat bottom edge.
-     */
+  
     public static void addRoof() {
 
         System.out.println("     /\\");
