@@ -2,7 +2,7 @@ package Mastery;
 
 public class House {
 
-  //
+  
     public static void addRoof() {
 
         System.out.println("     /\\");
